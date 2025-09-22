@@ -1,0 +1,14 @@
+[build]
+  # We already have the build, so skip building
+  command = ""
+  # Publish the pre-built dist directory
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "18"
+
+[[redirects]]
+  # Handle client-side routing
+  from = "/*"
+  to = "/index.html"
+  status = 200
