@@ -2,6 +2,10 @@
 
 A modern, interactive React TypeScript application for creating and managing location pins with a clean, minimalist interface featuring bidirectional hover interactions between sidebar and map.
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://map-pin-dashboard.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue?style=for-the-badge&logo=github)](https://github.com/mohini3493/map-pin-board)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/3d4bb0b0-ba06-425c-8b79-c9cbeac89ce1/deploy-status)](https://app.netlify.com/sites/map-pin-dashboard/deploys)
+
 ## ✨ Features
 
 ### Core Functionality
@@ -42,8 +46,8 @@ A modern, interactive React TypeScript application for creating and managing loc
 1. **Clone the repository**
 
    ```bash
-   git clone <repository-url>
-   cd pinmap
+   git clone https://github.com/mohini3493/map-pin-board.git
+   cd map-pin-board
    ```
 
 2. **Install dependencies**
